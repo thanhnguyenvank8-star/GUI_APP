@@ -16,11 +16,12 @@ Thanh_Moc_Quan_Com/
 └── README.md
 ```
 
-- `app.py`: tạo cửa sổ chính và điều hướng giữa các trang.
-- `data.py`: lưu thực đơn, giá món, phụ thu và phương thức thanh toán.
-- `trang_nhap.py`: nhập tên khách hàng, số bàn và kiểm tra dữ liệu.
-- `trang_menu.py`: chọn món, giỏ hàng, tính tiền và xuất hóa đơn.
-- `README.md`: mô tả và hướng dẫn chạy dự án.
+- app.py: Tạo cửa sổ chính và điều hướng giữa các trang.
+- data.py: Lưu thực đơn, giá món, phụ thu và phương thức thanh toán.
+- trang_nhap.py: Nhập tên khách hàng, số bàn và kiểm tra dữ liệu.
+- trang_menu.py: Chọn món, giỏ hàng, tính tiền và xuất hóa đơn.
+- README.md: Mô tả và hướng dẫn chạy dự án.
+- .gitignore: Quy định các tệp và thư mục Git không cần theo dõi.
 
 ## 3. Chức năng
 1. Nhập thông tin khách hàng.
