@@ -8,6 +8,7 @@ Giao diện tối giản, sử dụng trắng, đen và xám.
 ## 2. Cấu trúc thư mục
 ```text
 Thanh_Moc_Quan_Com/
+├── .gitignore
 ├── app.py
 ├── data.py
 ├── trang_nhap.py
@@ -68,3 +69,5 @@ python app.py
 Đây là sản phẩm học tập GUI cơ bản. Thực đơn được khai báo trong `data.py`;
 hóa đơn được lưu dưới dạng tệp văn bản. Chương trình chưa sử dụng cơ sở dữ liệu
 hoặc thanh toán trực tuyến.
+
+
