@@ -200,17 +200,6 @@ def tao_trang_menu(parent, ham_quay_lai, ham_tao_don_moi):
     cb_pt.pack(fill="x", pady=3)
     cb_phuc_vu.bind("<<ComboboxSelected>>", lambda event: ve_gio_hang())
 
-    def khoa_don():
-        # Sau khi thanh toan, chi khoa cac thao tac cua don hien tai.
-        # Hai nut Quay lai va Don moi van duoc phep su dung.
-        cac_nut = [
-            cb_phuc_vu, cb_pt, cb_danh_muc, cb_mon,
-            spn, entry_ghi_chu, btn_them,
-            btn_thanh_toan, btn_giam, btn_xoa
-        ]
-        for widget in cac_nut:
-            widget.configure(state="disabled")
-
     def thanh_toan():
         if not gio_hang:
             messagebox.showwarning("Lỗi", "Đơn hàng đang trống.")
